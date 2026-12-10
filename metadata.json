@@ -1,0 +1,8 @@
+{
+  "name": "Electrical Engineering Toolkit",
+  "description": "Aplikasi kalkulator teknik elektro untuk mahasiswa dan teknisi: jatuh tegangan kabel, daya 3-fasa, perbaikan faktor daya, kode warna resistor, dan reaktansi LC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
